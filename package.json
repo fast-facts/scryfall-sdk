@@ -27,7 +27,7 @@
 	},
 	"devDependencies": {
 		"@types/node": "^26.6.6",
-		"eslint-config-final": "1.11.13",
+		"eslint-config-final": "1.11.14",
 		"typescript": "6.0.3",
 		"typescript-eslint": "8.73.0",
 		"vitest": "5.1.1"
